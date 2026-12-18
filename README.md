@@ -1,4 +1,4 @@
-# Mantenimiento de HAOS (Gemini)
+# HAOS Gemini CLI (`haos-gemini-cli`)
 
 Espacio de trabajo independiente (`haos-gemini/`) para gestionar Home Assistant OS mediante la herramienta unificada `./haos`.
 
