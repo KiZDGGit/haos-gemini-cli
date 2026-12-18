@@ -1,0 +1,7 @@
+# Ignorar credenciales privadas y evidencias locales
+.private/
+backups/
+plans/
+candidate_config.yaml
+*.private.json
+*.private.log
