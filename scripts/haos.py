@@ -68,8 +68,8 @@ class Client:
     def ws(self, command):
         """One native WS command, using macOS nc for working LAN routing."""
         url = urllib.parse.urlsplit(self.base)
-        if url.scheme != 'http' or url.hostname != '192.168.5.37':
-            raise ValueError('WebSocket transport configured for local HA endpoint only')
+        if url.scheme != 'http':
+            raise ValueError('WebSocket transport requires http scheme')
         local, peer = socket.socketpair()
         local.settimeout(90)
         process = subprocess.Popen(['/usr/bin/nc','-G','5',url.hostname,str(url.port or 80)],

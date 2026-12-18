@@ -52,7 +52,7 @@ chmod 0700 .private
 Crea el archivo `.private/access.json` con la siguiente estructura (reemplazando con tu URL y token reales):
 ```json
 {
-  "url": "http://192.168.5.37:8123",
+  "url": "http://TU_IP_DE_HOME_ASSISTANT:8123",
   "token": "TU_LONG_LIVED_ACCESS_TOKEN_AQUI"
 }
 ```
