@@ -1,6 +1,6 @@
 # Manual de la Suite CLI para Home Assistant OS (HAOS)
 
-Este documento detalla la arquitectura, diseño y uso de la suite de herramientas CLI ubicada en `/Users/nachoescalona/haos-gemini/`.
+Este documento detalla la arquitectura, diseño y uso de la suite de herramientas CLI ubicada en el directorio de trabajo del workspace (`haos-gemini/`).
 
 ## 1. Filosofía y Objetivos
 - **Independencia**: Funciona con Python 3 estándar y herramientas del sistema (`curl`, `nc`), sin dependencias pesadas de ESPHome u otros proyectos.

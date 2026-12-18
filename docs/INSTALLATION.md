@@ -33,7 +33,7 @@ haos-gemini/
 ### Paso 1: Clonar o Situarse en el Workspace
 Sitúate en el directorio de trabajo asignado:
 ```bash
-cd /Users/nachoescalona/haos-gemini
+cd /ruta/al/workspace/haos-gemini
 ```
 
 ### Paso 2: Asegurar Permisos del Wrapper
