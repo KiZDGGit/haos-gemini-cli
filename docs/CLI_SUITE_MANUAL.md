@@ -17,7 +17,7 @@ Este documento detalla la arquitectura, diseño y uso de la suite de herramienta
 | `states` | Consulta y filtrado de estados de entidades. | `./haos states --domain sensor --search temperatura` |
 | `services` | Listado y filtrado de servicios disponibles en HA. | `./haos services list --domain light` |
 | `dashboards` | Listado de paneles de Lovelace registrados. | `./haos dashboards` |
-| `lovelace` | Obtención de la configuración de un dashboard. | `./haos lovelace dashboard-termo` |
+| `lovelace` | Obtención de la configuración de un dashboard. | `./haos lovelace mi-dashboard` |
 | `service` | Ejecución de un servicio de HA (puede activar dispositivos). | `./haos service light turn_on '{"entity_id":"light.salon"}'` |
 | `raw` | Ejecución de comandos WebSocket nativos de HA en crudo. | `./haos raw '{"type":"get_config"}'` |
 | `logs` | Consulta de los registros del sistema de HA. | `./haos logs` |

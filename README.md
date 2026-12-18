@@ -11,7 +11,7 @@ Espacio de trabajo independiente (`haos-gemini/`) para gestionar Home Assistant 
 ./haos states --domain sensor --search temperatura
 ./haos services list
 ./haos dashboards
-./haos lovelace dashboard-termo
+./haos lovelace mi-dashboard
 ./haos raw '{"type":"get_config"}'
 ./haos logs
 ./haos check
